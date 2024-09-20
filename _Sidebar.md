@@ -1,3 +1,2 @@
-# Liamio
-He is the dumbest kid known to mankind and made BWR+.
-### Work in Progress!
+# Work in Progress!
+[Original BonziWORLD](https://bonziworld.org)
